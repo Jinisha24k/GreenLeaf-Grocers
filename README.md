@@ -2,6 +2,10 @@
 
 A Streamlit-based Retail Inventory and Billing Management System designed to simplify grocery store operations.
 
+## Live Demo
+
+[Click here to open GreenLeaf Grocers](https://greenleaf-grocers-6zrrhudwwgbqo7jds46cdq.streamlit.app/)
+
 ## Project Overview
 
 GreenLeaf Grocers helps grocery store owners manage products, monitor stock levels, generate customer bills, and analyze sales performance through an interactive dashboard.
