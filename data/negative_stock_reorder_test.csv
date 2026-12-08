@@ -1,0 +1,3 @@
+name,category,unit_price,stock_qty,reorder_level,expiry_date
+Test Negative Stock,Grocery,50,-2,5,2027-06-30
+Test Negative Reorder,Personal Care,35,15,-10,2027-08-15

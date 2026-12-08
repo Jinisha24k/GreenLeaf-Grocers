@@ -1,0 +1,4 @@
+name,category,unit_price,stock_qty,reorder_level,expiry_date
+Almonds,Grocery,250,20,5,2027-05-15
+Orange Juice,Beverages,120,15,5,2027-06-20
+Cookies,Snacks,50,30,10,2027-04-10

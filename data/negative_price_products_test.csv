@@ -1,0 +1,3 @@
+name,category,unit_price,stock_qty,reorder_level,expiry_date
+Test Rice Negative Price,Grocery,0,20,5,2027-06-30
+Test Soap,Personal Care,35,15,3,2027-08-15
